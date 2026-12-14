@@ -4,7 +4,7 @@
 
 	let { item }: { item: CatalogItem } = $props();
 
-	const PLACEHOLDER = '/covers/placeholder.webp';
+	const PLACEHOLDER = '/covers/placeholder.png';
 	const BASE_URL = import.meta.env.BASE_URL ?? '/';
 
 	function resolveImageUrl(path: string): string {
