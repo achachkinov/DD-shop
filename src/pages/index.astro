@@ -1,11 +1,48 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
+import Catalog from '../components/Catalog.svelte';
+import catalog from '../data/catalog.json';
+import type { CatalogItem } from '../types/catalog';
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+const items: CatalogItem[] = (catalog as CatalogItem[]).filter((item) => item.stock > 0);
+const availableCount = items.length;
 ---
 
-<Layout>
-	<Welcome />
+<Layout title="Club Shop — витрина клуба" description="Настольные игры и аксессуары клуба в наличии.">
+	<div class="min-h-screen bg-[#161618] text-[#f4f4f5]">
+		<div class="mx-auto flex w-full max-w-6xl flex-col gap-8 px-4 py-10 sm:px-6 lg:px-8">
+			<header class="flex flex-col gap-4 border-b border-[#2c2c30] pb-8">
+				<div class="flex items-center gap-2">
+					<span class="h-2 w-2 rounded-full bg-[#ff7a1a]"></span>
+					<span class="h-2 w-2 rounded-full bg-[#35d07f]"></span>
+					<span class="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#8b8b93]">
+						Клуб • Витрина
+					</span>
+				</div>
+				<h1 class="text-3xl font-bold tracking-tight sm:text-4xl">
+					Club <span class="text-[#ff7a1a]">Shop</span>
+				</h1>
+				<p class="max-w-xl text-sm leading-relaxed text-[#a1a1aa]">
+					Настольные игры и аксессуары, которые есть в клубе прямо сейчас.
+					Выберите игру и напишите нам в Telegram — поможем с покупкой.
+				</p>
+				<div class="flex flex-wrap items-center gap-3 text-xs">
+					<span class="rounded-full bg-[#35d07f]/15 px-3 py-1 font-medium text-[#5ee0a0] ring-1 ring-inset ring-[#35d07f]/30">
+						В наличии: {availableCount}
+					</span>
+					<span class="rounded-full bg-[#202022] px-3 py-1 font-medium text-[#a1a1aa] ring-1 ring-inset ring-[#2c2c30]">
+						Цены в рублях
+					</span>
+				</div>
+			</header>
+
+			<main>
+				<Catalog items={items} client:load />
+			</main>
+
+			<footer class="border-t border-[#2c2c30] pt-6 text-xs text-[#8b8b93]">
+				Club Shop — настольные игры и аксессуары клуба.
+			</footer>
+		</div>
+	</div>
 </Layout>

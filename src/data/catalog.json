@@ -1,0 +1,47 @@
+[
+  {
+    "sku": "00-00142",
+    "title": "Взрывные котята",
+    "category": "Настольные игры",
+    "price": 1290,
+    "stock": 3,
+    "image": "/covers/00-00142.webp",
+    "wiki_url": "https://club.ru"
+  },
+  {
+    "sku": "00-00199",
+    "title": "Бункер",
+    "category": "Настольные игры",
+    "price": 2490,
+    "stock": 1,
+    "image": "/covers/placeholder.webp",
+    "wiki_url": null
+  },
+  {
+    "sku": "00-00210",
+    "title": "Кодовые имена",
+    "category": "Настольные игры",
+    "price": 1890,
+    "stock": 0,
+    "image": "/covers/placeholder.webp",
+    "wiki_url": null
+  },
+  {
+    "sku": "00-00891",
+    "title": "Протекторы 63.5x88 мм (100 шт)",
+    "category": "Аксессуары",
+    "price": 250,
+    "stock": 14,
+    "image": "/covers/placeholder.webp",
+    "wiki_url": null
+  },
+  {
+    "sku": "00-00999",
+    "title": "Игра \"Очень длинное название\" для проверки переноса строк, кавычек и переполнения карточки на 390px",
+    "category": "Настольные игры",
+    "price": 3990,
+    "stock": 2,
+    "image": "/covers/broken-file.webp",
+    "wiki_url": null
+  }
+]
