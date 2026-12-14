@@ -5,8 +5,21 @@
 	let { item }: { item: CatalogItem } = $props();
 
 	const PLACEHOLDER = '/covers/placeholder.webp';
+	const BASE_URL = import.meta.env.BASE_URL ?? '/';
 
-	let imageSrc = $state(untrack(() => item.image));
+	function resolveImageUrl(path: string): string {
+		if (/^https?:\/\//i.test(path)) {
+			return path;
+		}
+
+		const base = BASE_URL.replace(/\/+$/, '');
+		const cleanPath = path.replace(/^\/+/, '');
+		return `${base}/${cleanPath}`.replace(/([^:]\/)\/+/g, '$1');
+	}
+
+	const PLACEHOLDER_URL = resolveImageUrl(PLACEHOLDER);
+
+	let imageSrc = $state(untrack(() => resolveImageUrl(item.image)));
 
 	const stockLabel = $derived(item.stock > 2 ? 'В наличии' : 'Мало (уточняйте)');
 	const isLowStock = $derived(item.stock <= 2);
@@ -20,8 +33,8 @@
 	function handleImageError(event: Event) {
 		const img = event.currentTarget as HTMLImageElement;
 		img.onerror = null;
-		if (imageSrc !== PLACEHOLDER) {
-			imageSrc = PLACEHOLDER;
+		if (imageSrc !== PLACEHOLDER_URL) {
+			imageSrc = PLACEHOLDER_URL;
 		}
 	}
 </script>
