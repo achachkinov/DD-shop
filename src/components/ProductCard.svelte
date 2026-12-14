@@ -28,7 +28,7 @@
 	const buyMessage = $derived(
 		`Здравствуйте! Хочу купить: ${item.title} (арт. ${item.sku}) — ${priceLabel}`,
 	);
-	const buyHref = $derived(`https://t.me/ТВОЙ_НИК?text=${encodeURIComponent(buyMessage)}`);
+	const buyHref = $derived(`https://t.me/Achachkin?text=${encodeURIComponent(buyMessage)}`);
 
 	function handleImageError(event: Event) {
 		const img = event.currentTarget as HTMLImageElement;
