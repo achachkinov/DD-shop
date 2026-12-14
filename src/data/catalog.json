@@ -5,7 +5,7 @@
     "category": "Настольные игры",
     "price": 1290,
     "stock": 3,
-    "image": "/covers/00-00142.webp",
+    "image": "/covers/00-00142.jpg",
     "wiki_url": "https://club.ru"
   },
   {
@@ -14,7 +14,7 @@
     "category": "Настольные игры",
     "price": 2490,
     "stock": 1,
-    "image": "/covers/placeholder.webp",
+    "image": "/covers/00-00199.jpg",
     "wiki_url": null
   },
   {
@@ -23,17 +23,26 @@
     "category": "Настольные игры",
     "price": 1890,
     "stock": 0,
-    "image": "/covers/placeholder.webp",
+    "image": "/covers/00-00210.jpg",
     "wiki_url": null
   },
   {
-    "sku": "00-00891",
-    "title": "Протекторы 63.5x88 мм (100 шт)",
-    "category": "Аксессуары",
-    "price": 250,
-    "stock": 14,
-    "image": "/covers/placeholder.webp",
+    "sku": "00-00315",
+    "title": "Каркассон",
+    "category": "Настольные игры",
+    "price": 2790,
+    "stock": 5,
+    "image": "/covers/00-00315.jpg",
     "wiki_url": null
+  },
+  {
+    "sku": "00-00502",
+    "title": "Колонизаторы",
+    "category": "Настольные игры",
+    "price": 5490,
+    "stock": 4,
+    "image": "/covers/00-00502.jpg",
+    "wiki_url": "https://club.ru/wiki/catan"
   },
   {
     "sku": "00-00999",
@@ -42,6 +51,60 @@
     "price": 3990,
     "stock": 2,
     "image": "/covers/broken-file.webp",
+    "wiki_url": null
+  },
+  {
+    "sku": "00-00891",
+    "title": "Протекторы 63.5x88 мм (100 шт)",
+    "category": "Протекторы",
+    "price": 250,
+    "stock": 14,
+    "image": "/covers/placeholder.webp",
+    "wiki_url": null
+  },
+  {
+    "sku": "00-00892",
+    "title": "Протекторы 45x68 мм (100 шт)",
+    "category": "Протекторы",
+    "price": 220,
+    "stock": 9,
+    "image": "/covers/placeholder.webp",
+    "wiki_url": null
+  },
+  {
+    "sku": "00-00893",
+    "title": "Протекторы 57.5x89 мм (100 шт)",
+    "category": "Протекторы",
+    "price": 280,
+    "stock": 6,
+    "image": "/covers/placeholder.webp",
+    "wiki_url": null
+  },
+  {
+    "sku": "00-00710",
+    "title": "Набор кубов для НРИ (7 шт)",
+    "category": "Аксессуары",
+    "price": 790,
+    "stock": 11,
+    "image": "/covers/placeholder.webp",
+    "wiki_url": null
+  },
+  {
+    "sku": "00-00720",
+    "title": "Башня для кубов",
+    "category": "Аксессуары",
+    "price": 1290,
+    "stock": 4,
+    "image": "/covers/placeholder.webp",
+    "wiki_url": null
+  },
+  {
+    "sku": "00-01050",
+    "title": "Подарочный сертификат клуба",
+    "category": "Сертификаты",
+    "price": 3000,
+    "stock": 25,
+    "image": "/covers/placeholder.webp",
     "wiki_url": null
   }
 ]
